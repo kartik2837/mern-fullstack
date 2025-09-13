@@ -28,7 +28,7 @@
     "autoprefixer": "^10.4.20"
   },
   "engines": {
-    "node": "18.x"
+    "node": "20.x"
   },
   "browserslist": {
     "production": [
