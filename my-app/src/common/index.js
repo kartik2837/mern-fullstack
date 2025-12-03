@@ -1,5 +1,5 @@
 
-const backendDomin = "http://localhost:5000"
+const backendDomin = "https://mern-fullstack-sooty.vercel.app"
 const SummaryApi = {
     SignUp: {
         url: `${backendDomin}/api/signup`,
@@ -96,5 +96,6 @@ const SummaryApi = {
         method: 'get'
     }
 }
+
 
 export default SummaryApi
